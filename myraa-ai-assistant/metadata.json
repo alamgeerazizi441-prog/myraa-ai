@@ -1,0 +1,6 @@
+{
+  "name": "Myraa AI Assistant",
+  "description": "A highly interactive, real-time voice-to-voice AI companion web app with a futuristic dark glassmorphic UI and real-time browser tool integrations.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
